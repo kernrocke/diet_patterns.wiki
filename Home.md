@@ -9,7 +9,5 @@ For details of each Stata algorithm in this project, see the Table below:
   
 |DO file|Description|
 |---|---|
-
 |`crc_diet_001`|This algorithm details the development of a Multiple Imputation model using complex equations to predict missing BMI data to be used as the main outcome variable for a Lasso Model Prediction for the Dietary Data|
-
 |`crc_diet_002`|This describes the early development of an alternative data reduction technique named treeless transformation|
